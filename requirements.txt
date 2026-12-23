@@ -1,0 +1,9 @@
+streamlit
+duckdb
+pandas
+google-genai
+numpy
+pypdf
+fastapi
+uvicorn
+python-multipart
